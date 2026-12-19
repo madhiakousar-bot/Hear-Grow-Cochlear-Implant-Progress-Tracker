@@ -1,7 +1,6 @@
 import os
 from datetime import date
 import streamlit as st
-from groq import Groq
 from dotenv import load_dotenv
 
 # Load local .env file if running locally (never commit .env to GitHub)
